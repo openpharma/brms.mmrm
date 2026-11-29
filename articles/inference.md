@@ -126,7 +126,7 @@ base_formula
 #>     AVISIT + RACE + SEX + WEIGHT
 #> attr(,"center")
 #> [1] TRUE
-#> <environment: 0x5639f4763f28>
+#> <environment: 0x5b33b3d6cf50>
 ```
 
 ``` r
@@ -285,7 +285,7 @@ marginals_custom - marginals_emmeans$emmean
 #> PBO|VIS4  0.000000e+00
 #> TRT|VIS1 -2.220446e-16
 #> TRT|VIS2 -2.220446e-16
-#> TRT|VIS3 -4.440892e-16
+#> TRT|VIS3  0.000000e+00
 #> TRT|VIS4  0.000000e+00
 ```
 
@@ -523,7 +523,7 @@ marginals_emmeans |>
 #> 4 PBO   VIS4    5.60   5.60    0       
 #> 5 TRT   VIS1   -1.29  -1.29   -2.22e-16
 #> 6 TRT   VIS2    0.847  0.847  -2.22e-16
-#> 7 TRT   VIS3    3.80   3.80   -4.44e-16
+#> 7 TRT   VIS3    3.80   3.80    0       
 #> 8 TRT   VIS4   10.1   10.1     0    
 ```
 

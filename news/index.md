@@ -2,6 +2,8 @@
 
 ## brms.mmrm 1.1.2
 
+CRAN release: 2026-10-21
+
 - Center nuisance variables which interact baseline with time and/or the
   subgroup within the cell of the data they apply to, rather than across
   the whole dataset. Centering these columns globally broke the
