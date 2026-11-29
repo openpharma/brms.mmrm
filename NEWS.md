@@ -1,6 +1,6 @@
 # brms.mmrm development version
 
-
+* Fix confidence bound order in `brm_marginal_data()` (#141, @chenyangsu).
 
 # brms.mmrm 1.1.2
 
